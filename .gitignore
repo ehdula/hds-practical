@@ -1,2 +1,26 @@
+# Original Week 1 rules
 *.log
 secrets.txt
+
+# Ignore everything unless explicitly allowed
+/*
+
+# Lab 1 submission files
+!/.gitignore
+!/README.md
+!/AI_USAGE.md
+!/Dockerfile
+!/environment.yml
+!/renv.lock
+
+# Patient datasets
+!/data/
+/data/*
+!/data/patients.csv
+!/data/patients_by_age.csv
+
+# Analyze scripts
+!/scripts/
+/scripts/*
+!/scripts/analyze.py
+!/scripts/analyze.R
